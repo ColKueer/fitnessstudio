@@ -1,0 +1,28 @@
+components:
+- layout_properties: {slot: nav-right}
+  name: navbar_links
+  properties: {}
+  type: FlowPanel
+- components:
+  - name: repeating_panel_1
+    properties: {item_template: Fitnessstudio.RowTemplate1}
+    type: RepeatingPanel
+  layout_properties: {slot: default}
+  name: data_grid_1
+  properties:
+    columns:
+    - {data_key: kurs, id: JKSDUP, title: Kurs}
+    - {data_key: wochentag, id: VJQQOR, title: Wochentag}
+    - {data_key: uhrzeit, id: OJLQEN, title: Uhrzeit}
+    - {data_key: trainer, expand: false, id: BJPTAZ, title: Trainer, width: 228.111083984375}
+    - {data_key: teilnehmer, id: IQJVJO, title: maximale Teilnehmer}
+    - {data_key: column_1, id: PHROPZ, title: Anmelden}
+  type: DataGrid
+- layout_properties: {slot: title}
+  name: label_1
+  properties: {text: Fitnessstudio}
+  type: Label
+container:
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate
+is_package: true

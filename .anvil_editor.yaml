@@ -3,7 +3,12 @@ unique_ids:
     standard-page.html: KBWEYNOTB2S7MMJJDQFQCYROQCI7JZKR
     theme.css: D7OU74ZA4M5IWPHTUONGIIASNW55F6KE
   forms:
-    Form1: DHXQKB3UODR5RJIBUWYIXP6Y6LIZB6VJ
+    Fitnessstudio: DHXQKB3UODR5RJIBUWYIXP6Y6LIZB6VJ
+    Fitnessstudio.Form1: '1775639150838188138146840.09888'
+    Fitnessstudio.Form1.RowTemplate2: '1775639179461233627920650.82617'
+    Fitnessstudio.Form1.RowTemplate3: '1775639192928649900243304.3392'
+    Fitnessstudio.RowTemplate1: '1775638042614798067666748.5203'
   modules: {}
   scripts: {}
-  server_modules: {}
+  server_modules:
+    Backend: '1775638067552979097568888.9001'

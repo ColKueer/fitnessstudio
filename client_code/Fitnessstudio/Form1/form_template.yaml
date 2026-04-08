@@ -1,0 +1,25 @@
+components:
+- layout_properties: {slot: nav-right}
+  name: navbar_links
+  properties: {}
+  type: FlowPanel
+- components:
+  - name: repeating_panel_1
+    properties: {item_template: Fitnessstudio.Form1.RowTemplate3}
+    type: RepeatingPanel
+  layout_properties: {slot: default}
+  name: data_grid_1
+  properties:
+    columns:
+    - {data_key: mitglied, id: JKSDUP, title: Mitglied}
+    - {data_key: column_2, expand: false, id: VJQQOR, title: Anmelden, width: 459.4443359375}
+  type: DataGrid
+- event_bindings: {}
+  layout_properties: {slot: top-left-btn}
+  name: button_1
+  properties: {text: zurück}
+  type: Button
+container:
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate
+is_package: true
